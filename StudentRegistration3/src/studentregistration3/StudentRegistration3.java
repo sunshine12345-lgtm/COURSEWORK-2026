@@ -395,6 +395,9 @@ mainPanel.add(scroll);
      * @param args the command line arguments
      */
     public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> {
+            new StudentRegistration3() .setVisible(true);
+        });
         // TODO code application logic here
     }
     
